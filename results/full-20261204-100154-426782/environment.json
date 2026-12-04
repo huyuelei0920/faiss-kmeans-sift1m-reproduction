@@ -1,0 +1,31 @@
+{
+  "mode": "full",
+  "base": 100000,
+  "queries": 1000,
+  "cpu": "AMD Ryzen 9 7945HX with Radeon Graphics",
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "faiss": "1.10.0",
+  "h5py": "3.12.1",
+  "matplotlib": "3.9.4",
+  "threads": 1,
+  "dataset_sha256": "dd6f0a6ed6b7ebb8934680f861a33ed01ff33991eaee4fd60914d854a0ca5984",
+  "centers": [
+    64,
+    256
+  ],
+  "probes": [
+    1,
+    4,
+    16
+  ],
+  "top": 10,
+  "rounds": 5,
+  "train_size": 16384,
+  "seed_base": 42,
+  "seed_train": 43,
+  "seed_kmeans": 42,
+  "iterations": 25,
+  "initializations": 1
+}

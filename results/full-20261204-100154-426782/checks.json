@@ -1,0 +1,16 @@
+[
+  {
+    "K": 64,
+    "queries": 1000,
+    "matching_sets": 1000,
+    "tie_only": 0,
+    "unexplained_queries": []
+  },
+  {
+    "K": 256,
+    "queries": 1000,
+    "matching_sets": 1000,
+    "tie_only": 0,
+    "unexplained_queries": []
+  }
+]

@@ -1,0 +1,4 @@
+faiss-cpu==1.10.0
+numpy==1.26.4
+h5py==3.12.1
+matplotlib==3.9.4
